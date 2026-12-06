@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pending Delete provides a free JSON index of daily domain drop lists, covering domains in pending delete across .com, .net, .org and over a thousand other extensions. The service confirms drop times against each registry and offers downloadable daily lists, enabling users to monitor domain redemption, pending delete status, or availability. It aims to simplify domain lifecycle tracking for developers, investors, and domain enthusiasts.
+Pending Delete provides a free JSON index of daily domain drop lists, covering domains in pending delete across .com, .net, .org and over a thousand other extensions. The service confirms drop times against each registry and offers downloadable daily lists, enabling users to monitor domain redemption, pending delete status, or availability. It aims to simplify domain lifecycle tracking for developers, investors, and domain enthusiasts, offering a simple API for programmatic access to up‑to‑date drop data, supporting integration into monitoring tools, research pipelines, and domain investment workflows.
 
 **Areas:** Domain · Data · Free · Monitoring · API
 
@@ -72,9 +72,10 @@ Pending Delete provides a free JSON index of daily domain drop lists, covering d
 
 Everything profiled for Pending Delete is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pendingdelete-net/](https://apis.io/providers/pendingdelete-net/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [PendingDelete.net MCP API](https://apis.io/apis/pendingdelete-net/pendingdeletenet-mcp-api/) — MCP JSON-RPC API providing domain drop search and status tools.
+- [PendingDelete.net API](https://apis.io/apis/pendingdelete-net/pendingdeletenet-mcp-api/) — MCP JSON-RPC API providing domain drop search and status tools.
 
 ### Published properties
 
@@ -104,6 +105,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://pendingdelete.net)
 - [Documentation](https://pendingdelete.net/datasets)
+- [Blog](https://pendingdelete.net/blog)
+- [Terms of service](https://pendingdelete.net/terms)
+- [Privacy policy](https://pendingdelete.net/privacy)
 
 ## API Evangelist rating
 
